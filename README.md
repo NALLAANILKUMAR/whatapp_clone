@@ -1,4 +1,8 @@
 # WhatsApp Clone
+![Node.js](https://img.shields.io/badge/Node.js-18.x-green)
+![Express](https://img.shields.io/badge/Express.js-Backend-lightgrey)
+![MongoDB](https://img.shields.io/badge/MongoDB-Atlas-brightgreen)
+![Author](https://img.shields.io/badge/Author-Nalla%20Anil%20Kumar-blue)
 
 A full-stack WhatsApp Web clone built with Node.js, Express, MongoDB, and React.
 
