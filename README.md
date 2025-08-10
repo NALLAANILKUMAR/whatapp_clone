@@ -1,56 +1,60 @@
-# WhatsApp Web Clone - Demo (Node.js + MongoDB + Simple Frontend)
+# WhatsApp Clone
 
-This is a deploy-ready demo that meets the evaluation task:
-- Processes webhook-style payloads (script included)
-- Stores messages in MongoDB
-- Provides APIs to list conversations and messages
-- Simple WhatsApp Web–like UI (mobile responsive)
-- "Send Message" UI stores messages to DB
-- Bonus: real-time updates with Socket.IO
+A full-stack WhatsApp Web clone built with Node.js, Express, MongoDB, and React.
 
-## Quick start (local / server)
+## 🚀 Features
+- Real-time messaging using Socket.IO
+- WhatsApp-style UI (HTML/CSS or Tailwind)
+- MongoDB for message storage
+- API to send and fetch messages
+- Responsive design
 
-1. Copy `.env.example` to `.env` and set `MONGODB_URI` (MongoDB Atlas recommended).
-2. Install dependencies:
-   ```bash
-   npm install
-   ```
-3. (Optional) Process payload JSON files:
-   - Put sample JSON files into `payloads/` (create folder).
-   - Run: `npm run process-payloads`
-4. Start the server:
-   ```bash
-   npm start
-   ```
-   or for development with automatic restart:
-   ```bash
-   npm run dev
-   ```
-5. Open `http://localhost:8080` (or your host/port). The UI is a single-page app served by the server.
+## 📂 Project Structure
+```
+backend/   # Node.js + Express + Socket.IO + MongoDB
+frontend/  # React UI with WhatsApp styling
+```
 
-## API Endpoints
+## ⚙️ Installation
 
-- `POST /webhook` — receive webhook payloads (type: message/status)
-- `GET /api/conversations` — list conversations grouped by wa_id
-- `GET /api/messages/:wa_id` — list messages for a conversation
-- `POST /api/send` — store a new message (demo only)
+### 1. Clone the repository
+```bash
+git clone https://github.com/NALLAANILKUMAR/whatapp_clone.git
+cd whatapp_clone
+```
 
-## Deployment suggestions
+### 2. Install dependencies
+```bash
+cd backend
+npm install
 
-- Use Render, Railway, Heroku, or any Node.js host.
-- Set environment variable `MONGODB_URI`.
-- Expose port `PORT` if needed (default 8080).
-- For static hosting + separate API, you may split frontend to Vercel and backend to Render — but this repo serves both together for simplicity.
+cd ../frontend
+npm install
+```
 
-## Notes & Assumptions
+### 3. Environment Variables
+Create a `.env` file in the backend folder with:
+```
+MONGODB_URI=mongodb+srv://<username>:<password>@cluster0.mongodb.net/?retryWrites=true&w=majority
+PORT=8000
+```
 
-- This is a demo implementation aiming for clarity and ease of deployment.
-- The `scripts/process_payloads.js` script tries to be tolerant to different webhook shapes. It expects JSON payload files in `payloads/`.
-- No external WhatsApp API calls are made — messages are stored locally in the DB.
-- You can use the `/webhook` endpoint to POST payloads directly (e.g., using `curl` or Postman).
+### 4. Run the app
+#### Backend
+```bash
+cd backend
+npm run dev
+```
+#### Frontend
+```bash
+cd frontend
+npm run dev
+```
 
-If you'd like, I can:
-- Add a Dockerfile for container deployment,
-- Add GitHub Actions to deploy automatically,
-- Improve UI fidelity to more closely match WhatsApp Web (icons, avatars, read receipts).
+Visit the frontend in your browser at `http://localhost:5173`.
 
+## 📦 Deployment
+You can deploy the backend to [Render](https://render.com/) and the frontend to [Netlify](https://www.netlify.com/) or [Vercel](https://vercel.com/).
+
+---
+**Author:** ANIL KUMAR
