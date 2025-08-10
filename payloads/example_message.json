@@ -1,0 +1,45 @@
+[
+  {
+    "type": "message",
+    "data": {
+      "wa_id": "919999999999",
+      "name": "Ravi Kumar",
+      "number": "+919999999999",
+      "message": "Hey! This is my first message.",
+      "timestamp": "2024-08-09T10:00:00Z",
+      "status": "sent",
+      "message_id": "msg-sample-1"
+    }
+  },
+  {
+    "type": "message",
+    "data": {
+      "wa_id": "918888888888",
+      "name": "Priya Sharma",
+      "number": "+918888888888",
+      "message": "Hi! How are you doing?",
+      "timestamp": "2024-08-09T10:05:00Z",
+      "status": "delivered",
+      "message_id": "msg-sample-2"
+    }
+  },
+  {
+    "type": "message",
+    "data": {
+      "wa_id": "917777777777",
+      "name": "Anil Kumar",
+      "number": "+917777777777",
+      "message": "This is a test message from Anil.",
+      "timestamp": "2024-08-09T10:10:00Z",
+      "status": "read",
+      "message_id": "msg-sample-3"
+    }
+  },
+  {
+    "type": "status",
+    "data": {
+      "message_id": "msg-sample-1",
+      "status": "read"
+    }
+  }
+]

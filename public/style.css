@@ -1,0 +1,31 @@
+/* Simple WhatsApp-like responsive layout */
+:root{--bg:#f0f2f5;--side:#ffffff;--accent:#075e54;--muted:#8a8a8a}
+*{box-sizing:border-box}
+body,html,#app{height:100%;margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--bg)}
+.app{display:flex;height:100vh}
+.sidebar{width:320px;background:var(--side);border-right:1px solid #ddd;display:flex;flex-direction:column}
+.header{padding:16px;font-weight:700;border-bottom:1px solid #eee}
+.conversations{overflow:auto;flex:1}
+.conv{padding:12px;border-bottom:1px solid #f1f1f1;cursor:pointer;display:flex;align-items:center}
+.conv:hover{background:#f7f7f7}
+.conv .meta{margin-left:12px}
+.name{font-weight:600}
+.preview{color:var(--muted);font-size:13px;margin-top:4px}
+.chat-area{flex:1;display:flex;flex-direction:column}
+.chat-header{padding:16px;border-bottom:1px solid #eee;background:#fff;font-weight:600}
+.messages{flex:1;overflow:auto;padding:16px;background:linear-gradient(#f7f7f7,#fff)}
+.msg{max-width:70%;padding:10px;border-radius:8px;margin-bottom:10px;display:inline-block}
+.msg.me{background:#dcf8c6;align-self:flex-end}
+.msg.they{background:#fff;border:1px solid #eee}
+.msg .time{display:block;text-align:right;color:#666;font-size:11px;margin-top:6px}
+.send-form{display:flex;padding:12px;border-top:1px solid #eee;background:#fff}
+.send-form input{flex:1;padding:10px;border-radius:20px;border:1px solid #ccc;margin-right:8px}
+.send-form button{background:var(--accent);color:#fff;border:none;padding:10px 16px;border-radius:20px}
+@media(max-width:700px){
+  .sidebar{width:40%}
+  .chat-header{font-size:14px;padding:10px}
+}
+@media(max-width:480px){
+  .sidebar{display:none}
+  .app{flex-direction:column}
+}

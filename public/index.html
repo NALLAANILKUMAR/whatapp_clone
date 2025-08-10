@@ -1,0 +1,27 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>WhatsApp Web Clone - Demo</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div id="app" class="app">
+    <aside class="sidebar">
+      <div class="header">WhatsApp Clone</div>
+      <div id="conversations" class="conversations"></div>
+    </aside>
+    <main class="chat-area">
+      <div id="chat-header" class="chat-header">Select a conversation</div>
+      <div id="messages" class="messages"></div>
+      <form id="sendForm" class="send-form" style="display:none;">
+        <input id="msgInput" placeholder="Type a message" autocomplete="off" />
+        <button type="submit">Send</button>
+      </form>
+    </main>
+  </div>
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>
